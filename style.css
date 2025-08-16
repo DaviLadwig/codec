@@ -1,0 +1,347 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    min-height: 100vh;
+    background-color: black;
+
+}
+
+
+.cabecalho{
+    width: 100%;
+    border: 4px solid;
+    background-color: black;
+}
+
+.cabecalho nav{
+    display: flex;
+    justify-content: center;
+}
+
+
+/*Apresentação*/
+
+.apresentacao{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+}
+
+.apresentacao_div{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    background: #FF3131;
+    background: linear-gradient(90deg,rgba(255, 49, 49, 1) 0%, rgba(255, 49, 49, 1) 24%, rgba(178, 6, 30, 1) 83%, rgba(178, 6, 30, 1) 100%);
+    
+}
+
+.apresentacao_div p{
+    padding: 15px 15px;
+    color: white;
+    font-size: 1.7rem;
+}
+
+/*Inicio sobre a code */
+
+.sobre{
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sobre h1{
+    font-size: 3.0rem;
+}
+
+.sobre span{
+    margin-top: 50px;
+    font-size: 1.5rem;
+}
+
+.sobre_div{
+    margin-top: 30px;
+    display: flex;
+    width: 60%;
+    gap: 30px;
+}
+
+.sobre_div img{
+    width: 500px;
+    border-radius: 10px;
+}
+
+.sobre_div p{
+    font-size: 1.5rem;
+    margin-top: 50px;
+}
+
+/*Div escolha a coda*/
+
+.escolha{
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.escolha h1{
+    font-size: 3.0rem;
+}
+
+.escolha_txt p{
+    font-size: 1.5rem;
+    color: #b2061e;
+    font-weight: bolder;
+}
+
+.escolha button{
+    width: 180px;
+    border-radius: 10px;
+    border: none;
+    background: #FF3131;
+    color: white;
+    font-weight: 700;
+    font-size: 1.5rem;
+    height: 70px;
+    opacity: 0.8;
+    transition: 0.6s;
+}
+
+.escolha button:hover{
+    transform: scale(1.1);
+    transition: 0.6s;
+    opacity: 1;
+}
+
+
+/*O que fazemos?*/
+
+.fazeres{
+    width: 100%;
+    height: 150vh;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.fazeres h1{
+    font-weight: bolder;
+    color: #FF3131;
+}
+
+
+
+.fazeres_div{
+    width: 70%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.fazer{
+    width: 70%;
+    padding: 30px 20px;
+    background: linear-gradient(132deg, #f78800,#FF3131,#b2061e);
+    background-size: 400% 400%;
+    animation: BackgroundGradient 15s ease infinite;;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.fazer h1{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    font-family: Open Sans, sans-serif;
+    color: #fff;
+    font-weight: 400;
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 2em;
+    padding: 5px;
+}
+
+.fazer h2{
+    padding-bottom: 15px;
+    color: black;
+    font-weight: bolder;
+    
+}
+
+.fazer p{
+    font-size: 1.5rem;
+    padding-top: 20px;
+    font-weight: 700;
+    color: white;
+}
+
+/*carrosel palavrass*/
+
+.carrosel{
+    border: 4px solid red;
+    width: 100%;
+    height: 10vh;
+    background: #FF3131;   
+    margin-top: 100px;
+}
+
+
+.carrosel_nome{
+    display: flex;
+    gap: 100px;
+    color: white;
+    width: 100%;
+    justify-content: center;
+    font-size: 1.5rem;    
+}
+
+.carrosel_nome p{
+    padding: 10px 10px;
+}
+
+/*ação div*/
+
+.acao{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}   
+
+.acao_div{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.acao_txt{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.acao_txt h1{
+    font-weight: bolder;
+    color: #FF3131;
+}
+
+.one p{
+    font-size: 1.5rem;
+    padding-top: 50px;
+    font-weight: 600;
+}
+
+.one span{
+    font-weight: bold;
+}
+
+.two p{
+    font-size: 1.5rem;
+    padding-top: 30px;
+    font-weight: 600;
+}
+
+.two button{
+    width: 180px;
+    border-radius: 10px;
+    border: none;
+    background: #FF3131;
+    color: white;
+    font-weight: 700;
+    font-size: 1.5rem;
+    height: 70px;
+    opacity: 0.8;
+    transition: 0.6s;
+    margin-top: 30px;
+}
+
+.two button:hover{
+    transform: scale(1.1);
+    transition: 0.6s;
+    opacity: 1;
+}
+
+.contato{
+    width: 100%;
+    margin-top: 100px;
+}
+
+.contato_div{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+.contato_txt h1{
+    font-weight: bolder;
+    color: #FF3131;
+    font-size: 2.8rem;
+}
+
+.contato_principal{
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contato_principal a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+.img-txt{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.img-txt p{
+    margin-top: 10px;
+}
+
+.contato_principal img{
+    width: 50px;
+}
+
+footer{
+    margin-top: 100px;
+    background-color: #FF3131;
+    color: white;
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 10vh;
+    align-items: center;
+}
+
+@keyframes BackgroundGradient {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+
+
+@import url('styles/global.css');
